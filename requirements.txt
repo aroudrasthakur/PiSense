@@ -1,0 +1,10 @@
+fastapi>=0.95
+uvicorn[standard]>=0.20
+httpx>=0.24
+prometheus-client>=0.15
+SQLAlchemy>=1.4
+aiosqlite>=0.20
+sentence-transformers>=2.2
+transformers>=4.30
+torch>=1.13; platform_system != 'Windows'
+# On Windows the user may need to install torch via the official wheel.
